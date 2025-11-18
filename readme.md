@@ -1,88 +1,109 @@
-# 💧 Water Intake Tracker App
+# 🃏 NFT Token Cards Collection
 
-A simple and intuitive mini-application designed to help users track their daily water intake.
+A Web3 project for collecting beautifully designed NFT cards representing different blockchain tokens.
 
 ## 🚀 About the Project
 
-Water Intake Tracker is a lightweight app created to help people build healthier hydration habits by monitoring how much water they drink throughout the day.
+**NFT Token Cards Collection** is a digital collectible project where each card represents a specific cryptocurrency or token. Cards come with unique designs, rarity tiers, and optional utility.
 
-## ✨ Features
+The goal of the project is to combine:
 
-* One-tap water intake logging
-* Custom portion size settings
-* Daily water goal
-* Progress bar
-* Daily intake history
-* Clean and minimal UI
+* Art ✨
+* Token identity 💠
+* Collectible mechanics 🎮
+* On‑chain ownership 🔗
+
+## ✨ Key Features
+
+* **Unique NFT Cards** for popular blockchain tokens (ETH, DEGEN, BASE, SONIC, etc.)
+* **Rarity system:** Common, Rare, Epic, Legendary, Mythic
+* **High‑quality card artwork** (2:3 ratio, 768×1152 format)
+* **On‑chain metadata**
+* **Upgradeable collection** (add new tokens over time)
+* **Optional utilities:** airdrop eligibility, loyalty points, roles, access to communities
+
+## 🎨 Card Design
+
+Each NFT card includes:
+
+* Token logo
+* Token name
+* Color palette based on the brand
+* Decorative frame (gold / neon / pixel / gradient)
+* Rarity indicator
+
+You can customize the design logic inside the `/design` folder.
 
 ## 🔧 Tech Stack
 
-* **Frontend:** React / Next.js / TypeScript *(customize if needed)*
-* **Backend:** Node.js / Express *(if used)*
-* **Database:** PostgreSQL / SQLite / Supabase *(optional)*
-* **State Management:** Zustand / Redux Toolkit *(if applicable)*
+* **Smart Contracts:** Solidity (ERC‑721 / OpenZeppelin)
+* **Frontend:** Next.js / React / TypeScript
+* **Blockchain:** Base / Sonic / Polygon / Ethereum
+* **Storage:** IPFS / NFT.Storage / Pinata
+* **Metadata:** JSON schemas for traits & rarity
 
-## 📦 Installation
+## 📦 Installation & Setup
 
 ```bash
-# Clone the repository
-git clone https://github.com/username/water-tracker.git
-cd water-tracker
+# Clone the repo
+git clone https://github.com/username/nft-token-cards.git
+cd nft-token-cards
 
 # Install dependencies
 npm install
 
-# Start in development mode
+# Start development server
 npm run dev
-
-# Production build
-npm run build
-npm start
 ```
 
-## 🧩 Project Structure
+## 📁 Project Structure
 
 ```
 /project
+  /contracts      # Smart contracts (ERC-721)
+  /public         # Static assets
+  /design         # Card templates & layers
+  /metadata       # Metadata JSON
   /src
-    /components
-    /hooks
-    /pages
-    /styles
+    /components   # UI components
+    /pages        # Frontend pages
     /utils
-  package.json
   README.md
 ```
 
-## 🧪 Testing
+## 🧪 Smart Contract Deployment
 
 ```bash
-npm run test
+npx hardhat compile
+npx hardhat run scripts/deploy.js --network base
 ```
 
 ## 🛠 Roadmap
 
-* Add drink reminders
-* Device sync
-* Charts and analytics
-* Mobile widget
-* Apple Health / Google Fit integration
+* Add pack opening mechanics
+* Add on‑chain rarity generation
+* Build marketplace integration
+* Add staking for card XP
+* Release weekly token card drops
+* Introduce decks & crafting
 
 ## 🤝 Contributing
 
-Contributions and suggestions are highly welcome.
+Contributions are welcome!
 
-1. Fork the repo
-2. Create a new branch
-3. Commit your changes
+1. Fork the repository
+2. Create a feature branch
+3. Implement your changes
 4. Open a Pull Request
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+MIT License — free to use and remix.
 
 ## 🙌 Author
 
-kraken8.eth — Web3 enthusiast creating simple and helpful mini-tools.
+kraken8.eth
 
-If you like the project — ⭐ give it a star on GitHub!
+Building tools & NFT collections for the Base and Sonic communities.
+
+⭐ If you like the project — leave a star on GitHub!
